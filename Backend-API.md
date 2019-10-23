@@ -107,7 +107,7 @@ Returns translations and titles for a language. Usually called when language was
          "title": "Friendship",
       },
       ...
-   ],
+   ]
 }
 ```
 
