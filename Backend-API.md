@@ -116,7 +116,7 @@ Returns translations and titles for a language. Usually called when language was
 Returns the feed for a specific category in a specific translation.
 #### Parameters:
 - category _string_
-- translation _string_
+- translation _string_ (must be `abbreviation` field of a translation sent by the backend)
 #### Example call: https://dv2dt9p1r9xgg.cloudfront.net/feed?category=friendship&translation=ESV
 #### Response:
 ```json
