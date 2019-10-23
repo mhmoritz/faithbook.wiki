@@ -6,7 +6,7 @@ BibleFeed is a classic [JAM-stack](https://jamstack.org/) project. The website d
 
 The following section describes the API so that every developer has an overview about which routes are available and what data they return.
 
-## Routes
+# Routes
 
 ### `/`
 #### Description:
