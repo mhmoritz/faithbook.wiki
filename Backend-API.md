@@ -85,7 +85,30 @@ Returns translations and titles for a language. Usually called when language was
 #### Example call: https://dv2dt9p1r9xgg.cloudfront.net/translationsAndTitles?language=en
 #### Response:
 ```json
-"Faithbook API"
+{
+   "translations": [
+      {
+         "abbreviation": "ESV",
+         "nativeName": "English Standard Version"
+      },
+      {
+         "abbreviation": "KJV",
+         "nativeName": "King James Version"
+      },
+      ...
+   ],
+   "titles": [
+      {
+         "key": "daily",
+         "title": "Daily Feed",
+      },
+      {
+         "key": "friendship",
+         "title": "Friendship",
+      },
+      ...
+   ],
+}
 ```
 
 ### `/feed`
