@@ -119,8 +119,32 @@ Returns the feed for a specific category in a specific translation.
 - translation _string_ (must be `abbreviation` field of a translation sent by the backend)
 #### Example call: https://dv2dt9p1r9xgg.cloudfront.net/feed?category=friendship&translation=ESV
 #### Response:
-```json
-"Faithbook API"
+```
+[
+   {
+      "id": 0,
+      "post_text": "",
+      "post_source": "",
+      "category": "",
+      "image_url": "",
+      "author_name": "",
+      "author_hotlink": "",
+      "author_image_url": "",
+      "alt_text": "",
+   },
+   {
+      "id": 0,
+      "post_text": "",
+      "post_source": "",
+      "category": "",
+      "image_url": "",
+      "author_name": "",
+      "author_hotlink": "",
+      "author_image_url": "",
+      "alt_text": "",
+   },
+   ...
+]
 ```
 ### `/translations`
 ### `/allCategories`
