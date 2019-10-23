@@ -78,7 +78,15 @@ The first call a new client should make to the backend during initialisation. Fe
 ```
 
 ### `/translationsAndTitles`
-Example call: https://dv2dt9p1r9xgg.cloudfront.net/
+#### Description:
+Returns translations and titles for a language. Usually called when language was changed by user.
+#### Parameters:
+- language _string_ (must be [ISO-639-1 code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes))
+#### Example call: https://dv2dt9p1r9xgg.cloudfront.net/translationsAndTitles?language=en
+#### Response:
+```json
+"Faithbook API"
+```
 
 ### `/feed`
 
