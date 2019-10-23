@@ -174,7 +174,7 @@ _(Will be deprecated soon. Use `/translationsAndTitles` instead.)_
 Returns the titles available for a specific language.
 #### Parameters:
 - language _string_ (must be [ISO-639-1 code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes))
-#### Example call: https://dv2dt9p1r9xgg.cloudfront.net/titles?language=en
+#### Example call: https://dv2dt9p1r9xgg.cloudfront.net/allCategories?language=en
 #### Response:
 ```
 [
