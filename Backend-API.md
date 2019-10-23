@@ -147,4 +147,24 @@ Returns the feed for a specific category in a specific translation.
 ]
 ```
 ### `/translations`
+#### Description:
+Returns the translations available for a specific language.
+#### Parameters:
+- language _string_ (must be [ISO-639-1 code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes))
+#### Example call: https://dv2dt9p1r9xgg.cloudfront.net/translations?language=en
+#### Response:
+```
+[
+   {
+      "abbreviation": "ESV",
+      "nativeName": "English Standard Version"
+   },
+   {
+      "abbreviation": "KJV",
+      "nativeName": "King James Version"
+   },
+   ...
+]
+```
+
 ### `/allCategories`
