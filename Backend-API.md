@@ -112,6 +112,15 @@ Returns translations and titles for a language. Usually called when language was
 ```
 
 ### `/feed`
-
+#### Description:
+Returns the feed for a specific category in a specific translation.
+#### Parameters:
+- category _string_
+- translation _string_
+#### Example call: https://dv2dt9p1r9xgg.cloudfront.net/feed?category=friendship&translation=ESV
+#### Response:
+```json
+"Faithbook API"
+```
 ### `/translations`
 ### `/allCategories`
