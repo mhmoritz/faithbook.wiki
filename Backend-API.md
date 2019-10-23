@@ -146,7 +146,8 @@ Returns the feed for a specific category in a specific translation.
    ...
 ]
 ```
-### `/translations` _(Will be deprecated soon. Use `/translationsAndTitles` instead.)_
+### `/translations`
+_(Will be deprecated soon. Use `/translationsAndTitles` instead.)_
 #### Description:
 Returns the translations available for a specific language.
 #### Parameters:
@@ -168,3 +169,23 @@ Returns the translations available for a specific language.
 ```
 
 ### `/allCategories`
+_(Will be deprecated soon. Use `/translationsAndTitles` instead.)_
+#### Description:
+Returns the titles available for a specific language.
+#### Parameters:
+- language _string_ (must be [ISO-639-1 code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes))
+#### Example call: https://dv2dt9p1r9xgg.cloudfront.net/titles?language=en
+#### Response:
+```
+[
+   {
+      "key": "daily",
+      "title": "Daily Feed",
+   },
+   {
+      "key": "friendship",
+      "title": "Friendship",
+   },
+   ...
+]
+```
