@@ -146,7 +146,7 @@ Returns the feed for a specific category in a specific translation.
    ...
 ]
 ```
-### `/translations`
+### `/translations` _(Will be deprecated soon. Use `/translationsAndTitles` instead.)_
 #### Description:
 Returns the translations available for a specific language.
 #### Parameters:
