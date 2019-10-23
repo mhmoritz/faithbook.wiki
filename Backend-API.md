@@ -9,8 +9,78 @@ The following section describes the API so that every developer has an overview 
 ## Routes
 
 ### `/`
+#### Description:
+Default route which should not be called by the client. For information purposes only.
+#### Parameters: _None_
+#### Example call: https://dv2dt9p1r9xgg.cloudfront.net/
+#### Response:
+```json
+"Faithbook API"
+```
+
 ### `/init`
+#### Description:
+The first call a new client should make to the backend during initialisation. Fetches the app's full content based on the user's browser's preferred language.
+#### Parameters: _None_
+#### Example call: https://dv2dt9p1r9xgg.cloudfront.net/init
+#### Response:
+```
+{
+   "language": "en",
+   "translations": [
+      {
+         "abbreviation": "ESV",
+         "nativeName": "English Standard Version"
+      },
+      {
+         "abbreviation": "KJV",
+         "nativeName": "King James Version"
+      },
+      ...
+   ],
+   "titles": [
+      {
+         "key": "daily",
+         "title": "Daily Feed",
+      },
+      {
+         "key": "friendship",
+         "title": "Friendship",
+      },
+      ...
+   ],
+   "feed": [
+      {
+         "id": 0,
+         "post_text": "",
+         "post_source": "",
+         "category": "",
+         "image_url": "",
+         "author_name": "",
+         "author_hotlink": "",
+         "author_image_url": "",
+         "alt_text": "",
+      },
+      {
+         "id": 0,
+         "post_text": "",
+         "post_source": "",
+         "category": "",
+         "image_url": "",
+         "author_name": "",
+         "author_hotlink": "",
+         "author_image_url": "",
+         "alt_text": "",
+      },
+      ...
+   ]
+}
+```
+
 ### `/translationsAndTitles`
+Example call: https://dv2dt9p1r9xgg.cloudfront.net/
+
 ### `/feed`
+
 ### `/translations`
 ### `/allCategories`
