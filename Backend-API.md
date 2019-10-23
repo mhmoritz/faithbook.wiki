@@ -20,7 +20,7 @@ Default route which should not be called by the client. For information purposes
 
 ### `/init`
 #### Description:
-The first call a new client should make to the backend during initialisation. Fetches the app's full content based on the user's browser's preferred language.
+Returns the app's full content based on the user's browser's preferred language. Usually the first call a new client should make to the backend during initialisation. 
 #### Parameters: _None_
 #### Example call: https://dv2dt9p1r9xgg.cloudfront.net/init
 #### Response:
