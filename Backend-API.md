@@ -123,31 +123,34 @@ Returns the feed for a specific category in a specific translation.
 #### Example call: https://dv2dt9p1r9xgg.cloudfront.net/feed?category=friendship&translation=ESV
 #### Response:
 ```
-[
-   {
-      "id": 0,
-      "post_text": "",
-      "post_source": "",
-      "category": "",
-      "image_url": "",
-      "author_name": "",
-      "author_hotlink": "",
-      "author_image_url": "",
-      "alt_text": "",
-   },
-   {
-      "id": 0,
-      "post_text": "",
-      "post_source": "",
-      "category": "",
-      "image_url": "",
-      "author_name": "",
-      "author_hotlink": "",
-      "author_image_url": "",
-      "alt_text": "",
-   },
-   ...
-]
+{
+   "id": "friendship",
+   "posts": [
+      {
+         "id": 0,
+         "post_text": "",
+         "post_source": "",
+         "category": "",
+         "image_url": "",
+         "author_name": "",
+         "author_hotlink": "",
+         "author_image_url": "",
+         "alt_text": "",
+      },
+      {
+         "id": 0,
+         "post_text": "",
+         "post_source": "",
+         "category": "",
+         "image_url": "",
+         "author_name": "",
+         "author_hotlink": "",
+         "author_image_url": "",
+         "alt_text": "",
+      },
+      ...
+   ]
+}
 ```
 ### `/translations`
 _(Will be deprecated soon. Use `/translationsAndTitles` instead.)_
