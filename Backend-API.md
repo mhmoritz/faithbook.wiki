@@ -49,31 +49,34 @@ Returns the app's full content based on the user's browser's preferred language.
       },
       ...
    ],
-   "feed": [
-      {
-         "id": 0,
-         "post_text": "",
-         "post_source": "",
-         "category": "",
-         "image_url": "",
-         "author_name": "",
-         "author_hotlink": "",
-         "author_image_url": "",
-         "alt_text": "",
-      },
-      {
-         "id": 0,
-         "post_text": "",
-         "post_source": "",
-         "category": "",
-         "image_url": "",
-         "author_name": "",
-         "author_hotlink": "",
-         "author_image_url": "",
-         "alt_text": "",
-      },
-      ...
-   ]
+   "feed": {
+      "id": "friendship",
+      "posts": [
+         {
+            "id": 0,
+            "post_text": "",
+            "post_source": "",
+            "category": "",
+            "image_url": "",
+            "author_name": "",
+            "author_hotlink": "",
+            "author_image_url": "",
+            "alt_text": "",
+         },
+         {
+            "id": 0,
+            "post_text": "",
+            "post_source": "",
+            "category": "",
+            "image_url": "",
+            "author_name": "",
+            "author_hotlink": "",
+            "author_image_url": "",
+            "alt_text": "",
+         },
+         ...
+      ]
+   }
 }
 ```
 
