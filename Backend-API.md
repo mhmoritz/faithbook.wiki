@@ -50,7 +50,7 @@ Returns the app's full content based on the user's browser's preferred language.
       ...
    ],
    "feed": {
-      "id": "friendship",
+      "id": "daily",
       "posts": [
          {
             "id": 0,
@@ -80,9 +80,9 @@ Returns the app's full content based on the user's browser's preferred language.
 }
 ```
 
-### `/translationsAndTitles`
+### `/initLanguage`
 #### Description:
-Returns translations and titles for a language. Usually called when language was changed by user.
+Returns translations, titles and standard ("daily") feed for a language. Usually called when language was changed by user.
 #### Parameters:
 - language _string_ (must be [ISO-639-1 code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes))
 #### Example call: https://dv2dt9p1r9xgg.cloudfront.net/translationsAndTitles?language=en
@@ -110,7 +110,35 @@ Returns translations and titles for a language. Usually called when language was
          "title": "Friendship",
       },
       ...
-   ]
+   ],
+   "feed": {
+      "id": "daily",
+      "posts": [
+         {
+            "id": 0,
+            "post_text": "",
+            "post_source": "",
+            "category": "",
+            "image_url": "",
+            "author_name": "",
+            "author_hotlink": "",
+            "author_image_url": "",
+            "alt_text": "",
+         },
+         {
+            "id": 0,
+            "post_text": "",
+            "post_source": "",
+            "category": "",
+            "image_url": "",
+            "author_name": "",
+            "author_hotlink": "",
+            "author_image_url": "",
+            "alt_text": "",
+         },
+         ...
+      ]
+   }
 }
 ```
 
